@@ -167,6 +167,7 @@ screenshots/chat.png
 Python Developer
 
 GitHub: https://github.com/GodNikhilYT
+
 LinkedIn: https://www.linkedin.com/in/nikhil-choudhary-mca-student-java-developer/
 
 ---
