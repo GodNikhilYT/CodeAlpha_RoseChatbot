@@ -105,7 +105,11 @@ def reply(text):
         return "I'm doing great! Thanks for asking."
 
     elif "creator" in msg or "created" in msg:
-        return "I was created using Python."
+        return (
+            "🌹 I was developed by Nikhil Choudhary.\n"
+            "💻 Built with Python and CustomTkinter.\n"
+            "😊 Thank you for asking!"
+        )
 
     elif "time" in msg:
         from datetime import datetime
