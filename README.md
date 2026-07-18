@@ -72,9 +72,7 @@ RoseChatbot/
 
 ### Clone Repository
 
-```bash
-git clone https://github.com/yourusername/RoseChatbot.git
-```
+git clone https://github.com/GodNikhilYT/RoseChatbot.git
 
 ### Move into Project
 
