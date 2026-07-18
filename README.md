@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="image/rose.jpg" width="150" alt="Rose AI Chatbot Logo">
+<img width="640" height="640" alt="Image" src="https://github.com/user-attachments/assets/e7db9d07-7557-469f-8bb6-cf533d14f09e" />
 
 # 🤖 Rose AI Chatbot
 
