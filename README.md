@@ -140,12 +140,11 @@ Because it's hiss-terical! 🐍
 
 ## 📸 Screenshots
 
-> Add screenshots here.
 
-```
-screenshots/home.png
-screenshots/chat.png
-```
+
+
+<img width="1365" height="767" alt="Image" src="https://github.com/user-attachments/assets/63a436de-c9df-432c-a26a-621fdc497618" />
+<img width="1365" height="767" alt="Image" src="https://github.com/user-attachments/assets/d23a565e-2b47-4259-b8e1-0788f4357939" />
 
 ---
 
